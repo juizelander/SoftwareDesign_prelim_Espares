@@ -39,6 +39,21 @@
     <ClInclude Include="Book.h">
       <Filter>Header Files\models</Filter>
     </ClInclude>
+    <ClInclude Include="Admin.h">
+      <Filter>Header Files\models</Filter>
+    </ClInclude>
+    <ClInclude Include="Student.h">
+      <Filter>Header Files\models</Filter>
+    </ClInclude>
+    <ClInclude Include="StudentController.h">
+      <Filter>Header Files\controller</Filter>
+    </ClInclude>
+    <ClInclude Include="AdminController.h">
+      <Filter>Header Files\controller</Filter>
+    </ClInclude>
+    <ClInclude Include="TransactionController.h">
+      <Filter>Header Files\controller</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="lIBRARY_MANAGEMENT_SYSTEM.cpp">
@@ -48,6 +63,18 @@
       <Filter>Header Files\controller</Filter>
     </ClCompile>
     <ClCompile Include="BookController.cpp">
+      <Filter>Source Files\controller</Filter>
+    </ClCompile>
+    <ClCompile Include="TransactionRecord.h">
+      <Filter>Header Files\models</Filter>
+    </ClCompile>
+    <ClCompile Include="StudentController.cpp">
+      <Filter>Source Files\controller</Filter>
+    </ClCompile>
+    <ClCompile Include="AdminController.cpp">
+      <Filter>Source Files\controller</Filter>
+    </ClCompile>
+    <ClCompile Include="TransactionController.cpp">
       <Filter>Source Files\controller</Filter>
     </ClCompile>
   </ItemGroup>

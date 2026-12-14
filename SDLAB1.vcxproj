@@ -140,16 +140,25 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="Admin.h" />
+    <ClInclude Include="AdminController.h" />
     <ClInclude Include="Book.h" />
     <ClInclude Include="framework.h" />
     <ClInclude Include="Resource.h" />
     <ClInclude Include="lIBRARY_MANAGEMENT_SYSTEM.h" />
+    <ClInclude Include="Student.h" />
+    <ClInclude Include="StudentController.h" />
     <ClInclude Include="targetver.h" />
+    <ClInclude Include="TransactionController.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="AdminController.cpp" />
     <ClCompile Include="BookController.cpp" />
     <ClCompile Include="BookController.h" />
     <ClCompile Include="lIBRARY_MANAGEMENT_SYSTEM.cpp" />
+    <ClCompile Include="StudentController.cpp" />
+    <ClCompile Include="TransactionController.cpp" />
+    <ClCompile Include="TransactionRecord.h" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="SDLAB1.rc" />
